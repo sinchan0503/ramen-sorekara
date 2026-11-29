@@ -6,6 +6,7 @@ emoji: "🌶️"
 rating: 4
 image: "/images/tenpo-nakano-shirunashi-01.jpg"
 imagePosition: "center 60%"
+ogImage: "/images/tenpo-nakano-shirunashi-og.jpg"
 tags: ["担々麺", "中野区", "中野坂上"]
 lat: 35.6979
 lng: 139.6791
